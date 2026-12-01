@@ -1,7 +1,7 @@
 ---
 title: Organizational Hierarchy Graph
 description: Interactive vis-network tree showing how an organization, its divisions, and its departments are stored as nodes joined by PART_OF edges, with ancestor and descendant highlighting.
-image: /sims/org-hierarchy-graph/org-hierarchy-graph.png
+image: sims/org-hierarchy-graph/org-hierarchy-graph.png
 og:image: /sims/org-hierarchy-graph/org-hierarchy-graph.png
 twitter:image: /sims/org-hierarchy-graph/org-hierarchy-graph.png
 social:

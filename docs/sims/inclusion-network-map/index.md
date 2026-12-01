@@ -2,7 +2,7 @@
 title: Inclusion Network Map
 description: Interactive force-directed graph comparing segregated and integrated communication networks with nodes colored by demographic group and inclusion metrics.
 quality_score: 82
-image: /sims/inclusion-network-map/inclusion-network-map.png
+image: sims/inclusion-network-map/inclusion-network-map.png
 og:image: /sims/inclusion-network-map/inclusion-network-map.png
 twitter:image: /sims/inclusion-network-map/inclusion-network-map.png
 social:

@@ -2,7 +2,7 @@
 title: Centrality Equity Dashboard
 description: Interactive three-panel dashboard showing centrality metric distributions across demographic groups with equity ratio indicators.
 quality_score: 82
-image: /sims/centrality-equity-dashboard/centrality-equity-dashboard.png
+image: sims/centrality-equity-dashboard/centrality-equity-dashboard.png
 og:image: /sims/centrality-equity-dashboard/centrality-equity-dashboard.png
 twitter:image: /sims/centrality-equity-dashboard/centrality-equity-dashboard.png
 social:

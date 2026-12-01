@@ -1,7 +1,7 @@
 ---
 title: Data Consent Framework
 description: Interactive p5.js flowchart of the five components of meaningful data consent (Notice, Purpose, Scope, Access, Recourse) with a feedback loop and a scenario picker for applying each component to an organizational analytics project.
-image: /sims/data-consent-framework/data-consent-framework.png
+image: sims/data-consent-framework/data-consent-framework.png
 og:image: /sims/data-consent-framework/data-consent-framework.png
 twitter:image: /sims/data-consent-framework/data-consent-framework.png
 social:

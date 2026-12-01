@@ -1,7 +1,7 @@
 ---
 title: Complete Organizational Graph Schema
 description: Interactive vis-network meta-model of the complete organizational graph schema showing ten node types and thirteen edge types, with sample Cypher and a question picker for assessing what each element contributes.
-image: /sims/org-graph-schema/org-graph-schema.png
+image: sims/org-graph-schema/org-graph-schema.png
 og:image: /sims/org-graph-schema/org-graph-schema.png
 twitter:image: /sims/org-graph-schema/org-graph-schema.png
 social:

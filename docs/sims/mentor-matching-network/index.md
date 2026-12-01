@@ -2,7 +2,7 @@
 title: Mentor-Mentee Matching Network
 description: Interactive bipartite graph visualization of mentor-mentee pairing with skill similarity, network proximity, and cross-departmental reach scoring.
 quality_score: 80
-image: /sims/mentor-matching-network/mentor-matching-network.png
+image: sims/mentor-matching-network/mentor-matching-network.png
 og:image: /sims/mentor-matching-network/mentor-matching-network.png
 twitter:image: /sims/mentor-matching-network/mentor-matching-network.png
 social:

@@ -2,7 +2,7 @@
 title: Event Log Anatomy
 description: Interactive diagram showing the anatomy of a single event log record with required and optional fields, with toggle between Email and Chat event examples.
 quality_score: 80
-image: /sims/event-log-anatomy/event-log-anatomy.png
+image: sims/event-log-anatomy/event-log-anatomy.png
 og:image: /sims/event-log-anatomy/event-log-anatomy.png
 twitter:image: /sims/event-log-anatomy/event-log-anatomy.png
 social:

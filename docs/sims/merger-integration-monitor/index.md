@@ -2,7 +2,7 @@
 title: Merger Integration Monitor
 description: Animated force-directed graph showing cross-legacy communication evolution during an 18-month post-merger integration period.
 quality_score: 82
-image: /sims/merger-integration-monitor/merger-integration-monitor.png
+image: sims/merger-integration-monitor/merger-integration-monitor.png
 og:image: /sims/merger-integration-monitor/merger-integration-monitor.png
 twitter:image: /sims/merger-integration-monitor/merger-integration-monitor.png
 social:

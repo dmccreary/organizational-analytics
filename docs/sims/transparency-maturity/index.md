@@ -1,7 +1,7 @@
 ---
 title: Transparency Maturity Model
 description: Interactive p5.js maturity model with four levels of analytics transparency (Opaque, Notified, Informed, Participatory) and a six-question self-assessment that marks an organization's approximate level and lists the next steps.
-image: /sims/transparency-maturity/transparency-maturity.png
+image: sims/transparency-maturity/transparency-maturity.png
 og:image: /sims/transparency-maturity/transparency-maturity.png
 twitter:image: /sims/transparency-maturity/transparency-maturity.png
 social:

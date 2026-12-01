@@ -1,7 +1,7 @@
 ---
 title: Graph Library Architecture
 description: Interactive layered architecture diagram showing five tiers of an organizational analytics graph library from database to consumers.
-image: /sims/graph-library-architecture/graph-library-architecture.png
+image: sims/graph-library-architecture/graph-library-architecture.png
 og:image: /sims/graph-library-architecture/graph-library-architecture.png
 twitter:image: /sims/graph-library-architecture/graph-library-architecture.png
 social:

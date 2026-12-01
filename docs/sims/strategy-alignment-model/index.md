@@ -2,7 +2,7 @@
 title: Strategy Alignment Graph Model
 description: Interactive three-layer graph visualization showing how individual tasks connect through projects to strategic objectives, with alignment strength indicators.
 quality_score: 82
-image: /sims/strategy-alignment-model/strategy-alignment-model.png
+image: sims/strategy-alignment-model/strategy-alignment-model.png
 og:image: /sims/strategy-alignment-model/strategy-alignment-model.png
 twitter:image: /sims/strategy-alignment-model/strategy-alignment-model.png
 social:

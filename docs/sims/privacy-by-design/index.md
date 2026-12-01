@@ -1,7 +1,7 @@
 ---
 title: Privacy by Design Architecture
 description: Interactive p5.js layered architecture diagram showing twelve privacy controls across the Data Collection, Storage, Analysis, and Reporting layers, with collapsible layers and a scoring mode for assessing an analytics system.
-image: /sims/privacy-by-design/privacy-by-design.png
+image: sims/privacy-by-design/privacy-by-design.png
 og:image: /sims/privacy-by-design/privacy-by-design.png
 twitter:image: /sims/privacy-by-design/privacy-by-design.png
 social:

@@ -2,7 +2,7 @@
 title: Batch vs Stream Processing
 description: Interactive split-screen simulation comparing batch and stream processing pipelines side by side, showing trade-offs in freshness, latency, and error handling.
 quality_score: 80
-image: /sims/batch-vs-stream/batch-vs-stream.png
+image: sims/batch-vs-stream/batch-vs-stream.png
 og:image: /sims/batch-vs-stream/batch-vs-stream.png
 twitter:image: /sims/batch-vs-stream/batch-vs-stream.png
 social:

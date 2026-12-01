@@ -1,7 +1,7 @@
 ---
 title: Capstone Project Component Map
 description: Interactive vis-network concept map showing seven capstone project components, their chapter dependencies, and inter-component relationships.
-image: /sims/capstone-component-map/capstone-component-map.png
+image: sims/capstone-component-map/capstone-component-map.png
 og:image: /sims/capstone-component-map/capstone-component-map.png
 twitter:image: /sims/capstone-component-map/capstone-component-map.png
 social:

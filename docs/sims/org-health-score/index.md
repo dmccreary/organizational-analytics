@@ -1,7 +1,7 @@
 ---
 title: Organizational Health Score Dashboard
 description: Interactive dashboard showing a composite organizational health score with circular gauge, radar chart, dimension bars, 12-month sparkline, and alerts panel.
-image: /sims/org-health-score/org-health-score.png
+image: sims/org-health-score/org-health-score.png
 og:image: /sims/org-health-score/org-health-score.png
 twitter:image: /sims/org-health-score/org-health-score.png
 social:

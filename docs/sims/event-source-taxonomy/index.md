@@ -2,7 +2,7 @@
 title: Event Source Taxonomy
 description: Interactive hierarchical tree diagram showing the taxonomy of organizational event sources with expandable branches and hover tooltips.
 quality_score: 80
-image: /sims/event-source-taxonomy/event-source-taxonomy.png
+image: sims/event-source-taxonomy/event-source-taxonomy.png
 og:image: /sims/event-source-taxonomy/event-source-taxonomy.png
 twitter:image: /sims/event-source-taxonomy/event-source-taxonomy.png
 social:

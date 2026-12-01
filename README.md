@@ -65,8 +65,16 @@ Open your browser to `http://localhost:8000`.
 
 ### Deploy to GitHub Pages
 
+This site builds with [Zensical](https://zensical.org) (the Rust-based
+successor to MkDocs from the Material team) and deploys automatically via
+GitHub Actions (`.github/workflows/docs.yml`) on every push to `main`. There
+is no manual `mkdocs gh-deploy` step anymore.
+
+To check your work locally before pushing:
+
 ```bash
-mkdocs gh-deploy
+zensical build          # fast iteration check
+mkdocs build --strict   # authoritative check (nav/link breaks)
 ```
 
 ## Repository Structure

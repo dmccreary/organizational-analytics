@@ -2,7 +2,7 @@
 title: ETL Event-to-Graph Transform
 description: Interactive step-through visualization showing how a single raw event record is decomposed into graph nodes and edges during ETL transformation.
 quality_score: 80
-image: /sims/etl-event-to-graph/etl-event-to-graph.png
+image: sims/etl-event-to-graph/etl-event-to-graph.png
 og:image: /sims/etl-event-to-graph/etl-event-to-graph.png
 twitter:image: /sims/etl-event-to-graph/etl-event-to-graph.png
 social:

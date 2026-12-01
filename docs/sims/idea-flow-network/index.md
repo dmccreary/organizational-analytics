@@ -2,7 +2,7 @@
 title: Idea Flow Network Visualization
 description: Interactive force-directed graph showing how novel ideas travel through organizational communication networks, with innovation hubs and idea deserts.
 quality_score: 82
-image: /sims/idea-flow-network/idea-flow-network.png
+image: sims/idea-flow-network/idea-flow-network.png
 og:image: /sims/idea-flow-network/idea-flow-network.png
 twitter:image: /sims/idea-flow-network/idea-flow-network.png
 social:

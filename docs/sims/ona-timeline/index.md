@@ -1,8 +1,10 @@
 ---
 title: ONA Timeline
 description: An interactive timeline tracing the history of Organizational Network Analysis from Moreno's sociograms in 1934 to AI-powered org-graph digital twins in 2023.
-image: /sims/ona-timeline/ona-timeline.png
+image: sims/ona-timeline/ona-timeline.png
 og:image: /sims/ona-timeline/ona-timeline.png
+social:
+    cards: false
 quality_score: 72
 ---
 # History of Organizational Network Analysis

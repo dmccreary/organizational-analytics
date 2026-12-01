@@ -2,7 +2,7 @@
 title: Complete Event Stream Pipeline
 description: End-to-end animated visualization of the 5-stage event stream pipeline from capture through graph preparation.
 quality_score: 80
-image: /sims/event-stream-pipeline/event-stream-pipeline.png
+image: sims/event-stream-pipeline/event-stream-pipeline.png
 og:image: /sims/event-stream-pipeline/event-stream-pipeline.png
 twitter:image: /sims/event-stream-pipeline/event-stream-pipeline.png
 social:

@@ -2,7 +2,7 @@
 title: Hidden Achievement Detection Pipeline
 description: Interactive flowchart showing the five-stage pipeline for detecting hidden achievements through graph analysis of organizational communication networks.
 quality_score: 82
-image: /sims/hidden-achievement-detection/hidden-achievement-detection.png
+image: sims/hidden-achievement-detection/hidden-achievement-detection.png
 og:image: /sims/hidden-achievement-detection/hidden-achievement-detection.png
 twitter:image: /sims/hidden-achievement-detection/hidden-achievement-detection.png
 social:

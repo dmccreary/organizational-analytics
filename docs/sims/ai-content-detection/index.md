@@ -1,7 +1,7 @@
 ---
 title: AI Content Detection Pipeline
 description: Interactive flowchart showing three parallel detection paths (perplexity, stylometric, behavioral) converging to classify communications as AI-assisted or human-authored.
-image: /sims/ai-content-detection/ai-content-detection.png
+image: sims/ai-content-detection/ai-content-detection.png
 og:image: /sims/ai-content-detection/ai-content-detection.png
 twitter:image: /sims/ai-content-detection/ai-content-detection.png
 social:

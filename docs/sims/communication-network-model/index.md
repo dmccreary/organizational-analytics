@@ -1,7 +1,7 @@
 ---
 title: Communication Network Model
 description: Side-by-side vis-network comparison of aggregate and event-level communication edges built from the same four weeks of messages, with an edge count toggle and a time window filter.
-image: /sims/communication-network-model/communication-network-model.png
+image: sims/communication-network-model/communication-network-model.png
 og:image: /sims/communication-network-model/communication-network-model.png
 twitter:image: /sims/communication-network-model/communication-network-model.png
 social:

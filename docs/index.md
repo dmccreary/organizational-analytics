@@ -1,8 +1,10 @@
 ---
 title: Organizational Analytics with AI
 description: An interactive intelligent Organizational Analytics with AI textbook.
-image: /img/cover.png
+image: img/cover.png
 og:image: /img/cover.png
+social:
+    cards: false
 toc:
     - hide
 ---

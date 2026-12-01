@@ -2,7 +2,7 @@
 title: Normalization and Enrichment Pipeline
 description: Interactive pipeline diagram showing how raw events from diverse sources are normalized and enriched into graph-ready records.
 quality_score: 80
-image: /sims/normalization-pipeline/normalization-pipeline.png
+image: sims/normalization-pipeline/normalization-pipeline.png
 og:image: /sims/normalization-pipeline/normalization-pipeline.png
 twitter:image: /sims/normalization-pipeline/normalization-pipeline.png
 social:

@@ -2,7 +2,7 @@
 title: Property Graph Model
 description: Interactive property graph visualization showing employees, departments, and a project with inspectable properties on nodes and edges
 quality_score: 85
-image: /sims/property-graph-model/property-graph-model.png
+image: sims/property-graph-model/property-graph-model.png
 og:image: /sims/property-graph-model/property-graph-model.png
 twitter:image: /sims/property-graph-model/property-graph-model.png
 social:

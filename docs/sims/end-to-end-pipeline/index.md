@@ -1,7 +1,7 @@
 ---
 title: End-to-End Analytics Pipeline
 description: Interactive pipeline diagram showing six stages of organizational analytics from raw event ingestion through insight delivery with a continuous feedback loop.
-image: /sims/end-to-end-pipeline/end-to-end-pipeline.png
+image: sims/end-to-end-pipeline/end-to-end-pipeline.png
 og:image: /sims/end-to-end-pipeline/end-to-end-pipeline.png
 twitter:image: /sims/end-to-end-pipeline/end-to-end-pipeline.png
 social:

@@ -2,7 +2,7 @@
 title: Data Quality Check Framework
 description: Interactive three-tier quality check visualization showing record-level, batch-level, and graph-level data validation with dead letter queue routing.
 quality_score: 80
-image: /sims/data-quality-checks/data-quality-checks.png
+image: sims/data-quality-checks/data-quality-checks.png
 og:image: /sims/data-quality-checks/data-quality-checks.png
 twitter:image: /sims/data-quality-checks/data-quality-checks.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Multi-Entity Query Visualization
 description: Step-through p5.js MicroSim that executes a multi-entity Cypher query one clause at a time, highlighting the matched nodes and edges in a sample organizational graph and building the result table.
-image: /sims/multi-entity-query/multi-entity-query.png
+image: sims/multi-entity-query/multi-entity-query.png
 og:image: /sims/multi-entity-query/multi-entity-query.png
 twitter:image: /sims/multi-entity-query/multi-entity-query.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Skill Gap Heatmap
 description: Interactive heatmap showing skill coverage across teams, with cells colored by gap severity to help differentiate individual skill gaps from systemic training gaps.
-image: /sims/skill-gap-heatmap/skill-gap-heatmap.png
+image: sims/skill-gap-heatmap/skill-gap-heatmap.png
 og:image: /sims/skill-gap-heatmap/skill-gap-heatmap.png
 twitter:image: /sims/skill-gap-heatmap/skill-gap-heatmap.png
 social:

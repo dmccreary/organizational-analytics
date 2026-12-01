@@ -1,7 +1,7 @@
 ---
 title: Continuous Improvement Cycle
 description: Interactive circular diagram showing the four-phase continuous improvement cycle — Measure, Analyze, Intervene, Evaluate — with example scenarios and rotating animation.
-image: /sims/continuous-improvement-cycle/continuous-improvement-cycle.png
+image: sims/continuous-improvement-cycle/continuous-improvement-cycle.png
 og:image: /sims/continuous-improvement-cycle/continuous-improvement-cycle.png
 twitter:image: /sims/continuous-improvement-cycle/continuous-improvement-cycle.png
 social:

@@ -2,7 +2,7 @@
 title: Deduplication Pipeline
 description: Interactive simulation showing how events from multiple source systems with different identifiers are resolved through identity resolution into canonical graph nodes.
 quality_score: 80
-image: /sims/dedup-pipeline/dedup-pipeline.png
+image: sims/dedup-pipeline/dedup-pipeline.png
 og:image: /sims/dedup-pipeline/dedup-pipeline.png
 twitter:image: /sims/dedup-pipeline/dedup-pipeline.png
 social:

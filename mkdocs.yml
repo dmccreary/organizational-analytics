@@ -191,6 +191,8 @@ nav:
 
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   logo: img/logo-180.png
   favicon: img/favicon.ico
   palette:
@@ -211,7 +213,6 @@ theme:
 plugins:
   - search
   - social
-  - social_override
   - glightbox:
       touchNavigation: true
       loop: false
@@ -244,9 +245,12 @@ extra_javascript:
   - js/mathjax.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 
-watch:
-  - docs
-  - mkdocs.yml
+exclude_docs: |
+  learning-graph/linked-announcement.md
+  prompts/network-graph-visualization-appendicies.md
+
+hooks:
+  - hooks/mkdocs_serve_warning.py
 
 copyright: Copyright &copy; 2026 Dan McCreary. Licensed under <a href="license">CC BY-NC-SA 4.0</a> for non-commercial use.
 

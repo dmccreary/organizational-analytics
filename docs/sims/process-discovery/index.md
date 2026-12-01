@@ -2,7 +2,7 @@
 title: Process Discovery Flow
 description: Interactive simulation showing how process discovery transforms raw event logs into a visual process map, highlighting deviations from the expected hiring process.
 quality_score: 80
-image: /sims/process-discovery/process-discovery.png
+image: sims/process-discovery/process-discovery.png
 og:image: /sims/process-discovery/process-discovery.png
 twitter:image: /sims/process-discovery/process-discovery.png
 social:

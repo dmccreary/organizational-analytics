@@ -2,7 +2,7 @@
 title: Directed vs Undirected Graph
 description: Interactive comparison showing how edge direction conveys meaning in organizational graph models
 quality_score: 85
-image: /sims/directed-vs-undirected/directed-vs-undirected.png
+image: sims/directed-vs-undirected/directed-vs-undirected.png
 og:image: /sims/directed-vs-undirected/directed-vs-undirected.png
 twitter:image: /sims/directed-vs-undirected/directed-vs-undirected.png
 social:

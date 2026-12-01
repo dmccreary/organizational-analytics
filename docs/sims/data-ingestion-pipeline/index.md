@@ -2,7 +2,7 @@
 title: Data Ingestion Pipeline Architecture
 description: Interactive visualization of the end-to-end data ingestion pipeline from source systems through staging, ETL, quality gates, and graph database loading.
 quality_score: 80
-image: /sims/data-ingestion-pipeline/data-ingestion-pipeline.png
+image: sims/data-ingestion-pipeline/data-ingestion-pipeline.png
 og:image: /sims/data-ingestion-pipeline/data-ingestion-pipeline.png
 twitter:image: /sims/data-ingestion-pipeline/data-ingestion-pipeline.png
 social:

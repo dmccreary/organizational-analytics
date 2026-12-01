@@ -1,7 +1,7 @@
 ---
 title: Data Minimization Decision Tree
 description: Interactive p5.js decision tree that guides analysts through four yes or no questions to decide whether a data element should be collected for an organizational analytics project, with sample scenarios, feedback, and a try-your-own mode.
-image: /sims/data-minimization-tree/data-minimization-tree.png
+image: sims/data-minimization-tree/data-minimization-tree.png
 og:image: /sims/data-minimization-tree/data-minimization-tree.png
 twitter:image: /sims/data-minimization-tree/data-minimization-tree.png
 social:
